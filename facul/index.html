@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>DOM: Página Interativa com JavaScript</title>
+</head>
+<body>
+
+    <h1>DOM: Página Interativa com JavaScript</h1>
+
+    <button onclick="incrementar()">Incrementar</button>
+    <button onclick="decrementar()">Decrementar</button>
+
+    <p id="contador">0</p>
+
+    <input type="text" id="texto" placeholder="Digite algo..." oninput="contarCaracteres()">
+    <p id="qtd">0 caracteres</p>
+
+    <br><br>
+
+    <div id="nomes">
+        <p>Ranyelson</p>
+        <p>Miriam</p>
+        <p>Emanuelle</p>
+        <p>Casa</p>
+    </div>
+
+    <br><br>
+
+    <label>Escolha o tipo de lista:</label>
+    <select id="tipoLista">
+        <option value="ul">Lista Não Ordenada</option>
+        <option value="ol">Lista Ordenada</option>
+    </select>
+
+    <button onclick="criarLista()">Adicionar Lista</button>
+
+    <div id="listaContainer"></div>
+
+    <br>
+
+    <button onclick="resetarPagina()">Resetar Tudo</button>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
